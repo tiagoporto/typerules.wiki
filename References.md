@@ -4,3 +4,4 @@
 * [typecsset](https://github.com/csswizardry/typecsset)
 * [Compass](http://compass-style.org/)
 * [Sassaparilla](http://sass.fffunction.co/)
+* [type-scale](http://type-scale.com/)
