@@ -7,3 +7,4 @@
 * [type-scale](http://type-scale.com/)
 * [text-decoration-skip](https://developer.mozilla.org/pt-BR/docs/Web/CSS/text-decoration-skip)
 * [Gutenberg](https://github.com/BafS/Gutenberg)
+* [the good line height](https://www.thegoodlineheight.com/)
